@@ -1,0 +1,109 @@
+/* desktop */
+@media screen and (max-width: 1200px) {
+  .header-main__cookie {
+    height: 500px;
+  }
+}
+
+/* tablet */
+@media screen and (max-width: 1023px) {
+  .header-main__cookie {
+    height: 400px;
+  }
+  .menu {
+    display: none;
+  }
+  #hidden-menu {
+    display: block;
+  }
+  .header-main {
+    flex-direction: column-reverse;
+    justify-content: center;
+    gap: 30px 0;
+    min-height: 620px;
+  }
+  .represent {
+    text-align: center;
+  }
+  .represent__btn {
+    margin-top: 20px;
+    margin-bottom: 30px;
+  }
+  .advantages {
+    flex-direction: column;
+    gap: 40px 0;
+    align-items: center;
+  }
+  .advantage {
+    width: 400px;
+  }
+  .advantage__image {
+    width: 200px;
+    height: 200px;
+    margin-left: 100px;
+  }
+  .advantage__text {
+    text-align: center;
+  }
+  .cookies {
+    flex-direction: column;
+    align-items: center;
+    gap: 50px 0;
+  }
+  .cookie {
+    width: 400px;
+  }
+  .promotions {
+    flex-direction: column;
+    gap: 40px 0;
+    margin-bottom: 40px;
+  }
+  .promitions-info .section-title {
+    text-align: center;
+  }
+  .promotions__subscribe-btn {
+    margin: auto;
+  }
+  .promotions__image {
+    height: 300px;
+  }
+
+}
+
+/* mobile */
+@media screen and (max-width: 763px) {
+  .header-main {
+    min-height: 550px;
+  }
+  .header-main__cookie {
+    height: 300px;
+  }
+  .represent__title {
+    font-size: 30px;
+  }
+  .section-title {
+    font-size: 30px;
+  }
+  .represent__description {
+    font-size: 18px;
+  }
+  .advantage{
+    width: 300px;
+  }
+  .advantage__image {
+    width: 200px;
+    height: 200px;
+    margin-left: 50px;
+  }
+  .cookie {
+    width: 300px;
+  }
+  .footer-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px 0;
+  }
+  .contacts__links {
+    align-items: start;
+  }
+}

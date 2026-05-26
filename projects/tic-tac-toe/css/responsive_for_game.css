@@ -1,0 +1,16 @@
+@media screen and (max-width: 560px) {
+  .container-1 {
+    width: 300px;
+    height: 300px;
+  }
+  .field {
+    grid-auto-rows: 93.75px;
+    grid-column-gap: 9.375px;
+    grid-row-gap: 9.375px;
+  }
+  .cell {
+    height: 73.75px;
+    width: 73.75px;
+    margin: 10px;
+  }
+}

@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap');
+
+@keyframes move {
+  0% {
+    transform: translate(0, -100%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  
+}
+
+body {
+  background-color: #e7e7e7;
+  padding: 20px;
+  height: calc(100vh - 20px);
+  min-height: 630px;
+  display: flex;
+  gap: 20px 0;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  animation: 1s ease move;
+  transition: transform 1s;
+}
+
+#back-btn {
+  height: 40px;
+  width: 40px;
+  position: absolute;
+  top: 20px;
+  left: calc(100vw - 60px);
+
+  color: rgb(76, 76, 76);
+}
+
+#back-btn:hover {
+  cursor: pointer;
+}
+
+#game-info {
+  font-family: "Kanit", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: rgb(76, 76, 76);
+
+  opacity: 1;
+  transition: opacity 0.25s;
+}
+
+#next-player {
+  opacity: 1;
+  transition: opacity 0.25s;
+}
+
+.container-1 {
+  height: 480px;
+  width: 480px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 0px 11px 0px rgba(158,158,158,1);
+}
+
+.field {
+  height: 100%;
+  width: 100%;
+  background-image: url(../images/ttt_field.svg);
+
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-auto-rows: 150px;
+
+  grid-column-gap: 15px;
+  grid-row-gap: 15px;
+}
+
+.cell {
+  height: 110px;
+  width: 110px;
+  margin: 20px;
+
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.x {
+  background-image: url(../images/ttt_x.svg);
+  opacity: 1;
+}
+
+.x-lighted {
+  background-image: url(../images/ttt_x_lighted.svg);
+  opacity: 1;
+}
+
+.o {
+  background-image: url(../images/ttt_o.svg);
+  opacity: 1;
+}
+
+.o-lighted {
+  background-image: url(../images/ttt_o_lighted.svg);
+  opacity: 1;
+}

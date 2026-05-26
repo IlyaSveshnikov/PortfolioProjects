@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Илья Свешников | Фронтенд-разработчик</title>
+  <meta name="description" content="Илья Свешников — фронтенд-разработчик. Сайты под ключ: лендинги, корпоративные сайты, React-приложения. Адаптивная вёрстка, выгрузка на хостинг, подключение домена. От 1 000 ₽.">
+  <meta name="author" content="Илья Свешников">
+  <meta name="keywords" content="фронтенд разработчик, создание сайтов, лендинг, React, Next.js, веб-разработка, сайт под ключ, вёрстка">
+  <!-- Open Graph — замените YOUR_DOMAIN на ваш реальный домен и добавьте images/og-preview.png -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Илья Свешников | Фронтенд-разработчик">
+  <meta property="og:description" content="Сайты под ключ: от идеи до запуска. Лендинги, корпоративные сайты, React-приложения. От 1 000 ₽.">
+  <meta property="og:image" content="images/og-preview.png">
+  <meta property="og:locale" content="ru_RU">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Илья Свешников | Фронтенд-разработчик">
+  <meta name="twitter:description" content="Сайты под ключ: от идеи до запуска. От 1 000 ₽.">
+  <meta name="twitter:image" content="images/og-preview.png">
+  <link rel="icon" type="image/x-icon" href="images/portfolio_logo.svg">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+
+  <!-- Кастомный курсор -->
+  <div class="cursor_dot" id="cursor_dot" aria-hidden="true"></div>
+  <div class="cursor_ring" id="cursor_ring" aria-hidden="true"></div>
+
+  <!-- Spotlight-эффект курсора (только тёмная тема) -->
+  <div class="spotlight" id="spotlight" aria-hidden="true"></div>
+
+  <!-- Полоска прогресса скролла -->
+  <div class="scroll_progress" id="scroll_progress"></div>
+
+  <!-- ===== Навигация ===== -->
+  <nav>
+    <a class="git_link" href="https://github.com/IlyaSveshnikov" target="_blank">
+      <img src="images/github.png" alt="GitHub профиль">
+    </a>
+    <div class="nav_links" id="nav_links">
+      <a href="#about">О себе</a>
+      <a href="#process">Как работаю</a>
+      <a href="#pricing" hidden>Цены</a>
+      <a href="#projects">Проекты</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <div class="nav_controls">
+      <button class="theme_toggle" id="theme_toggle" aria-label="Переключить тему">🌙</button>
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header id="hero">
+    <div class="hero_decoration" aria-hidden="true">
+      <div class="hero_blob hero_blob_1"></div>
+      <div class="hero_blob hero_blob_2"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero_visual" aria-hidden="true">
+        <div class="hv_core"></div>
+        <div class="hv_ring hv_ring_1"><div class="hv_dot"></div></div>
+        <div class="hv_ring hv_ring_2"><div class="hv_dot"></div></div>
+        <div class="hv_ring hv_ring_3"><div class="hv_dot"></div></div>
+      </div>
+      <div class="hero-right">
+        <div class="availability">
+          <span class="availability_dot"></span>
+          Работаю с 10:00 до 20:00
+        </div>
+        <h1 class="hero_title">Ваш сайт —<br>от идеи до запуска</h1>
+        <p class="hero_subtitle"><span id="typewriter"></span><span class="type_cursor">|</span></p>
+        <a href="#contacts" class="btn btn_primary">Связаться</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== О себе ===== -->
+  <section id="about" class="about_section">
+    <div class="container">
+      <div class="about_content">
+        <div class="about_text">
+          <h2>О себе</h2>
+          <div class="separator"></div>
+          <p>Меня зовут Илья, я фронтенд-разработчик. Создаю современные, адаптивные сайты и веб-приложения — от одностраничных лендингов до полноценных React-приложений.</p>
+          <p>Работаю с проектами <strong>под ключ</strong>: проектирование, вёрстка, программирование, выгрузка на сервер и подключение домена — всё без лишних посредников. Пишу чистый код, слежу за деталями и соблюдаю сроки.</p>
+          <div class="cta_buttons">
+            <a href="#projects" class="btn btn_primary">Мои работы</a>
+            <!-- Добавьте файл cv.pdf в корень проекта -->
+            <!-- <a href="cv.pdf" download class="btn btn_secondary">Скачать резюме</a> -->
+          </div>
+        </div>
+        <img class="about_photo" src="images/me.png" alt="Илья Свешников" loading="lazy" hidden>
+      </div>
+      <div class="about_tech">
+        <h2>Стек технологий</h2>
+        <div class="separator"></div>
+        <div class="technologies_list">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" loading="lazy">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" loading="lazy">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" loading="lazy">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" title="React" loading="lazy">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" loading="lazy">
+          <img class="nextjs_icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" loading="lazy">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" loading="lazy">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" title="Figma" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Как я работаю ===== -->
+  <section id="process" class="process_section">
+    <div class="container">
+      <h2>Как я работаю</h2>
+      <div class="separator"></div>
+      <div class="process_steps">
+
+        <div class="process_step">
+          <div class="step_icon">01</div>
+          <h3>Обсуждение</h3>
+          <p>Выясняю задачу, цели и пожелания. Обсуждаем сроки и стоимость — без скрытых платежей.</p>
+        </div>
+
+        <div class="step_connector"></div>
+
+        <div class="process_step">
+          <div class="step_icon">02</div>
+          <h3>Разработка</h3>
+          <p>Верстаю и программирую сайт, показываю промежуточные результаты и учитываю правки.</p>
+        </div>
+
+        <div class="step_connector"></div>
+
+        <div class="process_step">
+          <div class="step_icon">03</div>
+          <h3>Запуск</h3>
+          <p>Выгружаю на сервер, подключаю домен. Сайт работает — вы получаете результат.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Стоимость ===== -->
+  <section id="pricing" class="pricing_section" hidden>
+    <div class="container">
+      <h2>Стоимость</h2>
+      <div class="separator"></div>
+      <p class="pricing_desc">Итоговая цена зависит от сложности проекта и обсуждается индивидуально</p>
+      <div class="pricing_cards">
+
+        <div class="pricing_card">
+          <h3 class="pricing_name">Лендинг</h3>
+          <div class="pricing_price">
+            <span class="pricing_from">от</span>
+            <span class="pricing_amount">1 000</span>
+            <span class="pricing_currency">₽</span>
+          </div>
+          <p class="pricing_subtitle">Одностраничный сайт или промо-страница</p>
+          <ul class="pricing_list">
+            <li>Адаптивная вёрстка</li>
+            <li>Анимации и переходы</li>
+            <li>Выгрузка на хостинг</li>
+            <li>Срок: 3–7 дней</li>
+          </ul>
+          <a href="#contacts" class="btn btn_secondary">Обсудить</a>
+        </div>
+
+        <div class="pricing_card pricing_featured">
+          <div class="pricing_badge">Популярно</div>
+          <h3 class="pricing_name">Сайт</h3>
+          <div class="pricing_price">
+            <span class="pricing_from">от</span>
+            <span class="pricing_amount">5 000</span>
+            <span class="pricing_currency">₽</span>
+          </div>
+          <p class="pricing_subtitle">Многостраничный корпоративный сайт</p>
+          <ul class="pricing_list">
+            <li>Индивидуальный дизайн</li>
+            <li>Адаптивная вёрстка</li>
+            <li>SEO-оптимизация</li>
+            <li>Выгрузка + домен</li>
+            <li>Срок: 7–14 дней</li>
+          </ul>
+          <a href="#contacts" class="btn btn_primary">Обсудить</a>
+        </div>
+
+        <div class="pricing_card">
+          <h3 class="pricing_name">Веб-приложение</h3>
+          <div class="pricing_price">
+            <span class="pricing_from">от</span>
+            <span class="pricing_amount">15 000</span>
+            <span class="pricing_currency">₽</span>
+          </div>
+          <p class="pricing_subtitle">React-приложение с расширенным функционалом</p>
+          <ul class="pricing_list">
+            <li>React / Next.js</li>
+            <li>Работа с API</li>
+            <li>Авторизация и роли</li>
+            <li>Деплой на сервер</li>
+            <li>Срок: 14–30 дней</li>
+          </ul>
+          <a href="#contacts" class="btn btn_secondary">Обсудить</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Проекты ===== -->
+  <main id="projects">
+    <div class="container">
+      <section class="projects">
+
+        <div class="projects_group">
+          <h2>Лендинги</h2>
+          <div class="separator"></div>
+          <div class="cards_of_projects">
+
+            <div class="project_card">
+              <div class="project_preview screenshot">
+                <img src="images/websites_icons/cookies_logo.png" alt="Превью Sweet Life" loading="lazy">
+              </div>
+              <h3 class="project_title">Sweet Life</h3>
+              <p class="project_desc">Лендинг для онлайн-магазина сладостей: информация о магазине, каталог товаров и оформление заказа.</p>
+              <div class="project_tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="card_links">
+                <a href="/projects/cookies/index.html" target="_blank" class="link_primary">Перейти →</a>
+              </div>
+            </div>
+
+            <div class="project_card">
+              <div class="project_preview screenshot">
+                <img src="images/websites_icons/uber-eats_logo.png" alt="Превью Uber Eats" loading="lazy">
+              </div>
+              <h3 class="project_title">Uber Eats</h3>
+              <p class="project_desc">Двухстраничный проект. Первая страница — список ресторанов, при клике открывается меню кафе «Пушкин».</p>
+              <div class="project_tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="card_links">
+                <a href="/projects/uber-eats/index.html" target="_blank" class="link_primary">Перейти →</a>
+              </div>
+            </div>
+
+            <div class="project_card">
+              <div class="project_preview screenshot">
+                <img src="images/websites_icons/robo-school_logo.png" alt="Превью Robo School" loading="lazy">
+              </div>
+              <h3 class="project_title">Robo School</h3>
+              <p class="project_desc">Сайт-визитка для школы робототехники.</p>
+              <div class="project_tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <div class="card_links">
+                <a href="/projects/robo-school/index.html" target="_blank" class="link_primary">Перейти →</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="projects_group">
+          <h2>JavaScript и React</h2>
+          <div class="separator"></div>
+          <div class="cards_of_projects">
+
+            <div class="project_card">
+              <div class="project_preview screenshot">
+                <img src="images/websites_icons/tic-tac-toe_logo.png" alt="Превью Крестики-нолики" loading="lazy">
+              </div>
+              <h3 class="project_title">Крестики-нолики</h3>
+              <p class="project_desc">Классическая игра крестики-нолики. Можно играть вдвоём или против бота.</p>
+              <div class="project_tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="card_links">
+                <a href="/projects/tic-tac-toe/index.html" target="_blank" class="link_primary">Перейти →</a>
+              </div>
+            </div>
+
+            <div class="project_card">
+              <div class="project_preview screenshot">
+                <img src="images/websites_icons/tanks_logo.png" alt="Превью Tank.io" loading="lazy">
+              </div>
+              <h3 class="project_title">Tank.io</h3>
+              <p class="project_desc">Браузерная игра, цель которой — уклоняться от снарядов как можно дольше.</p>
+              <div class="project_tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+              </div>
+              <div class="card_links">
+                <a href="/projects/tanks/index.html" target="_blank" class="link_primary">Перейти →</a>
+              </div>
+            </div>
+
+            <div class="project_card">
+              <div class="project_preview screenshot">
+                <img src="images/websites_icons/tasker_logo.png" alt="Превью Tasker" loading="lazy">
+              </div>
+              <h3 class="project_title">Tasker</h3>
+              <p class="project_desc">Веб-приложение для управления задачами (только фронтенд).<br>&bull; Логин: 1 &nbsp;&bull; Пароль: 1</p>
+              <div class="project_tags">
+                <span class="tag">React</span>
+              </div>
+              <div class="card_links">
+                <a href="https://todoapptasker.vercel.app" target="_blank" class="link_primary">Перейти →</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- ===== Контакты ===== -->
+  <section id="contacts" class="contacts_section">
+    <div class="container">
+      <h2>Контакты</h2>
+      <div class="separator"></div>
+      <p class="contacts_desc">Готов обсудить ваш проект. Напишите мне любым удобным способом.</p>
+      <div class="contacts_list">
+        <div class="contact">
+          <div class="contact_icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <p class="contact_title">Email</p>
+          <a class="contact_address" href="mailto:ilya_svesh@icloud.com">ilya_svesh@icloud.com</a>
+        </div>
+        <div class="contact">
+          <div class="contact_icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.97-.97a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <p class="contact_title">Телефон</p>
+          <a class="contact_address" href="tel:79093285797">+7 (909) 328-57-97</a>
+        </div>
+        <div class="contact">
+          <div class="contact_icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/></svg>
+          </div>
+          <p class="contact_title">Telegram</p>
+          <a class="contact_address" href="https://t.me/pita_chok" target="_blank">@pita_chok</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Свешников Илья. Веб-портфолио</p>
+    </div>
+  </footer>
+
+  <!-- Кнопка "наверх" -->
+  <button class="back_to_top" id="back_to_top" aria-label="Наверх">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

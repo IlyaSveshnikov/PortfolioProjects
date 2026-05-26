@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 51.03 51.03" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<radialGradient cx="25.515" cy="25.515" gradientTransform="matrix(1 0 0 1 0 0)" gradientUnits="userSpaceOnUse" id="RadialGradient" r="25.515">
+<stop offset="0" stop-color="#ffd400"/>
+<stop offset="1" stop-color="#ffffff"/>
+</radialGradient>
+</defs>
+<path d="M0 0L51.03 0L51.03 51.03L0 51.03L0 0Z" fill="url(#RadialGradient)" fill-rule="nonzero" opacity="1" stroke="none"/>
+<clipPath id="ArtboardFrame">
+<rect height="51.03" width="51.03" x="0" y="0"/>
+</clipPath>
+<g clip-path="url(#ArtboardFrame)" id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M25.5 0C11.4085 0 0 11.4085 0 25.5C0 39.5915 11.4085 51.0312 25.5 51.0312C39.5915 51.0312 51.0312 39.5915 51.0312 25.5C51.0312 11.4085 39.5915 0 25.5 0ZM25.5 8.5C34.8909 8.5 42.5313 16.1091 42.5312 25.5C42.5312 34.8909 34.8909 42.5313 25.5 42.5312C16.1091 42.5312 8.5 34.8909 8.5 25.5C8.5 16.1091 16.1091 8.5 25.5 8.5Z" fill="#0062a1" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Curve 1"/>
+</g>
+</svg>

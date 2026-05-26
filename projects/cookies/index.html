@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet life</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="responsive.css">
+  <link rel="shortcut icon" href="images/logo.png" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <a href="#" class="logo">
+          <img src="images/logo.png" alt="Logo" class="logo__image">
+          <p class="logo__text">Sweet life</p>
+        </a>
+        <nav class="menu">
+          <ul class="menu__list">
+            <li class="menu__item"><b>Main</b></li>
+            <li class="menu__item"><a href="#why-we" class="menu__link">Why we?</a></li>
+            <li class="menu__item"><a href="#popular-sweets" class="menu__link">Catalog</a></li>
+            <li class="menu__item"><a href="" class="menu__link">Contacts</a></li>
+            <li class="menu__item"><a href="" class="menu__link">Delivery</a></li>
+          </ul>
+        </nav>
+        <div class="icons-links">
+          <img src="images/basket.svg" alt="Basket">
+          <img src="images/heart.svg" alt="Heart">
+          <img src="images/menu.svg" alt="Hidden menu" id="hidden-menu">
+        </div>
+      </div>
+      <div class="header-main">
+        <div class="represent">
+          <h1 class="represent__title">Cookies for you</h1>
+          <p class="represent__description">Mind-blowing, incredibly tasty sweets prepared by hand by master craftsmen especially for you.</p>
+          <button class="represent__btn">Order</button>
+        </div>
+        <img src="images/main_cookie.png" alt="" class="header-main__cookie">
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="why-we">
+        <a name="why-we"></a>
+        <h1 class="section-title">Why we?</h1>
+        <div class="advantages">
+          <div class="advantage">
+            <img src="images/good_trained.svg" alt="" class="advantage__image">
+            <p class="advantage__text">Most of our pastry chefs were trained <span class="highlighted-text"> in Italy</span></p>
+          </div>
+          <div class="advantage">
+            <img src="images/quality.svg" alt="" class="advantage__image">
+            <p class="advantage__text">We carefully monitor <span class="highlighted-text">product quality</span></p>
+          </div>
+          <div class="advantage">
+            <img src="images/like.svg" alt="" class="advantage__image">
+            <p class="advantage__text">100+ satisfied clients <span class="highlighted-text">every day</span></p>
+          </div>
+        </div>
+      </section>
+      <section class="popular-sweets">
+        <a name="popular-sweets"></a>
+        <h1 class="section-title">Popular sweets</h1>
+        <div class="cookies">
+
+          <div class="cookie">
+            <img src="images/cookies/cookie_with_chocolate_pieces.png" alt="" class="cookie__img">
+            <h5 class="cookie__title">Chocolate chip cookies</h5>
+            <p class="cookie__desc">These cookies sometimes resemble animal footprints.</p>
+            <div class="order-cookie">
+              <div class="order-cookie__price">0.5 $/apiece</div>
+              <div>
+                <img class="order-cookie__image" src="images/basket.svg" alt="">
+                <img class="order-cookie__image" src="images/not_filled_heart.svg" alt="">
+              </div>
+            </div>
+          </div>
+
+          <div class="cookie">
+            <img src="images/cookies/macarons.png" alt="" class="cookie__img">
+            <h5 class="cookie__title">Macaron with chocolate</h5>
+            <p class="cookie__desc">Did you know that Macaron was invented in Italy, and not in France?</p>
+            <div class="order-cookie">
+              <div class="order-cookie__price">0.7 $/apiece</div>
+              <div>
+                <img class="order-cookie__image" src="images/basket.svg" alt="">
+                <img class="order-cookie__image" src="images/not_filled_heart.svg" alt="">
+              </div>
+            </div>
+          </div>
+
+          <div class="cookie">
+            <img src="images/cookies/croissant.png" alt="" class="cookie__img">
+            <h5 class="cookie__title">Сroissant</h5>
+            <p class="cookie__desc">But the croissant was already invented in France. It just melts in your mouth.</p>
+            <div class="order-cookie">
+              <div class="order-cookie__price">0.25 $/apiece</div>
+              <div>
+                <img class="order-cookie__image" src="images/basket.svg" alt="">
+                <img class="order-cookie__image" src="images/not_filled_heart.svg" alt="">
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="see-more">See more ↓</p>
+      </section>
+
+      <section class="promotions">
+        <div class="promitions-info">
+          <h1 class="section-title">Talk about promotions</h1>
+          <form action="" class="user-contacts-form">
+            <input type="text" class="user-contacts-form__input" placeholder="Name">
+            <input type="text" class="user-contacts-form__input" placeholder="Email">
+          </form>
+          <button class="promotions__subscribe-btn">Subscribe</button>
+          <p>By clicking "Subscribe" you agree to the personal data processing policy.</p>
+        </div>
+        <img src="images/for_promotions.png" alt="" class="promotions__image">
+      </section>
+    </div>  
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-info">
+        <div class="links">
+          <div class="links__col">
+            <a href="" class="links__item"><b>Main</b></a>
+            <a href="#why-we" class="links__item">Why we?</a>
+          </div>
+          <div class="links__col">
+            <a href="#popular-sweets" class="links__item">Cookies</a>
+            <a href="" class="links__item">Gingerbread products</a>
+          </div>
+        </div>
+        <div class="contacts">
+          <button class="order__button">Order</button>
+          <div class="contacts__links">
+            <a href="mailto:sweetlife@gmail.com" class="contacts__link">sweetlife@gmail.com</a>
+            <a href="tel:12345678900" class="contacts__link">+1 234 567-89-00</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

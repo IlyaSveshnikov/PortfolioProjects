@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 59.535 59.535" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<clipPath id="ArtboardFrame">
+<rect height="59.535" width="59.535" x="0" y="0"/>
+</clipPath>
+<g clip-path="url(#ArtboardFrame)" id="Layer-1" vectornator:layerName="Layer 1">
+<path d="M58.5609 33.0065L44.8839 49.8901" fill="#323232" fill-rule="nonzero" opacity="1" stroke="#323232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2" vectornator:layerName="Line 2"/>
+<path d="M0.956806 33.0065L15.8063 51.7187" fill="#323232" fill-rule="nonzero" opacity="1" stroke="#323232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2" vectornator:layerName="Line 1"/>
+<path d="M6.90865 30.8874C6.90865 15.0658 17.1429 2.23984 29.7675 2.23984C42.3921 2.23984 52.6264 15.0658 52.6264 30.8874C52.6264 46.709 42.3921 59.535 29.7675 59.535C17.1429 59.535 6.90865 46.709 6.90865 30.8874Z" fill="#6d6d6d" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Oval 1"/>
+<path d="M29.7798 0C13.3394 1.36653e-05 1.98597e-07 15.1185 0 33.7517L59.535 33.7517C59.535 15.1185 46.2203 2.25084e-07 29.7798 0Z" fill="#323232" fill-rule="nonzero" opacity="1" stroke="none" vectornator:layerName="Curve 1"/>
+<path d="M35.5103 37.6567L43.2498 45.6014" fill="none" opacity="1" stroke="#323232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2" vectornator:layerName="Line 7"/>
+<path d="M43.4322 37.8374L35.3279 45.4207" fill="none" opacity="1" stroke="#323232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2" vectornator:layerName="Line 8"/>
+<path d="M15.9887 37.476L23.7282 45.4207" fill="none" opacity="1" stroke="#323232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2" vectornator:layerName="Line 9"/>
+<path d="M23.9106 37.6567L15.8063 45.24" fill="none" opacity="1" stroke="#323232" stroke-linecap="butt" stroke-linejoin="round" stroke-width="2" vectornator:layerName="Line 10"/>
+</g>
+</svg>

@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@400;700&display=swap');
+
+@keyframes move {
+  0% {
+    transform: translate(0, -100%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  padding: 20px;
+  background-color: #e7e7e7;
+  height: calc(100vh - 40px);
+  min-height: 610px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  animation: 1s ease move;
+  transition: transform 1s;
+}
+
+.container {
+  width: 400px;
+  padding: 40px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 0px 11px 0px rgba(158,158,158,1);
+}
+
+.logo {
+  height: 150px;
+  width: 150px;
+  margin-left: 125px;
+  margin-bottom: 20px;
+}
+
+.game-name {
+  text-align: center;
+  margin-bottom: 20px;
+  font-family: "Kanit", sans-serif;
+  font-size: 50px;
+  font-weight: 700;
+  color: rgb(76, 76, 76);
+  text-shadow: 5px 5px 0px #b0b0b0;
+  text-transform: uppercase;
+}
+
+.choose {
+  font-family: "Kanit", sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: rgb(76, 76, 76);
+}
+
+.mode-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px 0;
+  align-items: center;
+}
+
+.mode-btn {
+  display: block;
+  padding: 10px;
+  width: 100%;
+  border: 2px solid rgb(76, 76, 76);
+  outline: none;
+  border-radius: 10px;
+  background-color: #e7e7e7;
+  font-family: "Kanit", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: rgb(76, 76, 76);
+  transition: background-color 0.2s ease;
+}
+
+.mode-btn:hover {
+  cursor: pointer;
+  background-color: #d0d0d0;
+}

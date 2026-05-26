@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Created with Vectornator (http://vectornator.io/) -->
+<svg height="100%" stroke-miterlimit="10" style="fill-rule:nonzero;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;" version="1.1" viewBox="0 0 24 24" width="100%" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:vectornator="http://vectornator.io" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs/>
+<g id="Untitled" vectornator:layerName="Untitled">
+<path d="M12 12L12.01 12" fill="none" opacity="1" stroke="#d26515" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" vectornator:layerName="path"/>
+<path d="M16 6L16 4C16 2.89543 15.1046 2 14 2L10 2C8.89543 2 8 2.89543 8 4L8 6" fill="none" opacity="1" stroke="#d26515" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" vectornator:layerName="path"/>
+<path d="M22 13C15.9347 17.0044 8.06535 17.0044 2 13" fill="none" opacity="1" stroke="#d26515" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" vectornator:layerName="path"/>
+<path d="M4 6L20 6C21.1046 6 22 6.89543 22 8L22 18C22 19.1046 21.1046 20 20 20L4 20C2.89543 20 2 19.1046 2 18L2 8C2 6.89543 2.89543 6 4 6Z" fill="none" opacity="1" stroke="#d26515" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" vectornator:layerName="rect"/>
+</g>
+</svg>

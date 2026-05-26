@@ -1,0 +1,444 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@400;600;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Jost', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+#mobile_menu {
+    overflow: hidden;
+    position: absolute;
+    z-index: 20;
+    width: 0vw;
+    height: 100vh;
+    background-color: #141024;
+    transition: 0.5s;
+}
+
+.close_btn {
+    margin: 10px;
+    display: flex;
+    justify-content: end;
+}
+
+.mobile_links_list {
+    width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px 0;
+    font-size: 20px;
+    height: calc(100vh - 64px);
+    text-align: center;
+    justify-content: center;
+    color: white;
+    transition: 0.3s;
+}
+
+.text_link {
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-position: 0% 100%;
+    background-repeat: no-repeat;
+    background-size: 0% 2px;
+    transition: background-size .3s;
+    color: white;
+}
+
+.text_link:hover {
+    background-size: 100% 2px;
+    cursor: pointer;
+}
+
+header {
+    height: 100vh;
+    min-height: 808px;
+    width: 100%;
+    background-color: #141024;
+    color: white;
+}
+
+.navbar_logo, .phone_number {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 160%; 
+}
+
+.icons {
+    gap: 0 10px;
+    display: none;
+}
+
+.top_header {
+    width: 90%;
+    padding: 30px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar_links_list {
+    list-style-type: none;
+    display: flex;
+    gap: 0 40px;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 160%; 
+    padding: 0 auto;
+}
+
+.main_header {
+    display: flex;
+    min-height: 700px;
+    justify-content: space-between;
+    align-items: center;
+    height: calc(100vh - 108px);
+    width: 80%;
+    margin: 0 auto;
+}
+
+.course_block {
+    width: 516px;
+    margin-right: 28px;
+}
+
+.school_name {
+    font-size: 70px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 160%;
+    margin-bottom: 20px;
+}
+
+.school_description {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 160%;
+    padding-bottom: 50px;
+}
+
+.sign_up_btn {
+    padding-top: 25px;
+    padding-bottom: 25px;
+    width: 260px;
+    font-size: 18px;
+    background-color: #D52027;
+    border: none;
+    border-radius: 5px;
+    font-weight: 400;
+    line-height: 160%;
+    color: white;
+    transition: .2s linear;
+}
+
+.sign_up_btn:hover {
+    cursor: pointer;
+    box-shadow: 0 0 0 3px #141024, 0 0 0 6px #D52027;
+}
+
+.woman {
+    margin-top: auto;
+}
+
+.about {
+    width: 80%;
+    margin: 80px auto;
+}
+
+.about_text {
+    color: #141024;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 160%;
+    display: block;
+    width: 891px;
+    margin-bottom: 60px;
+}
+
+.about_digits {
+    display: flex;
+    gap: 0 40px;
+}
+
+.digit {
+    color: #D52027;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 160%;
+}
+
+.digit_description {
+    color: rgba(20, 16, 36, 0.70);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 160%; 
+}
+
+.what_u_get {
+    background-color: #F9F9F9;
+}
+
+.rewards_content {
+    width: 80%;
+    margin: auto;
+    padding: 70px 0;
+}
+
+.section_title {
+    color: #141024;
+    font-size: 50px;
+    font-weight: 600;
+    line-height: 160%;
+    margin-bottom: 50px;
+}
+
+.rewards {
+    display: flex;
+    gap: 0 40px;
+}
+
+.reward_name {
+    color: #141024;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 160%; 
+    margin-bottom: 20px;
+}
+
+.reward_desc {
+    color: rgba(20, 16, 36, 0.70);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 160%; 
+}
+
+.stuff {
+    width: 80%;
+    margin: 100px auto;
+}
+
+.trainers_cards {
+    display: flex;
+    gap: 0 40px;
+    overflow-x: scroll;
+    scroll-behavior: smooth;
+}
+
+.trainers_cards::-webkit-scrollbar {
+    height: 5px;
+    scrollbar-width: 200px;
+}
+
+.trainers_cards::-webkit-scrollbar-track {
+    border-radius: 40px;
+    background: rgba(20, 16, 36, 0.08);
+}
+
+.trainers_cards::-webkit-scrollbar-thumb {
+    border-radius: 40px;
+    background: #141024;
+}
+
+.trainer_name {
+    color: #141024;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 160%; 
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.about_trainer {
+    color: rgba(20, 16, 36, 0.70);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 160%;
+    margin-bottom: 20px;
+}
+
+.more {
+    color: #D52027;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 160%; 
+    margin-bottom: 40px;
+}
+
+.nav_elems {
+    display: flex;
+    justify-content: end;
+    margin-top: 20px;
+    height: 40px;
+}
+
+#next:hover, #prev:hover {
+    cursor: pointer;
+}
+
+.more:hover {
+    cursor: pointer;
+}
+
+.products {
+    width: 80%;
+    margin: 80px auto;
+}
+
+.products_cards {
+    display: flex;
+    justify-content: center;
+    gap: 0 40px;
+}
+
+.product {
+    border-radius: 20px;
+    border: 1px solid rgba(20, 16, 36, 0.20);
+    padding: 40px;
+    width: calc((100vw - 80px)/3);
+    color: #141024;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 460px;
+    transition: background-color .3s;
+    transition: transform .3s;
+    max-width: 300px;
+}
+
+.product:hover {
+    background-color: #141024;
+    color: white;
+    transform: scale(1.05);
+}
+
+.prod_title {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 160%;
+    margin-bottom: 20px;
+}
+
+.prod_price {
+    text-align: center;
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 160%; 
+}
+
+.prod_desc {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 160%;
+}
+
+.product button {
+    width: 100%;
+}
+
+.sign_up {
+    background-image: url(images/form_bg.png);
+}
+
+.sign_up_content {
+    width: 80%;
+    margin: auto;
+    padding: 80px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.sign_up_ad_block {
+    color: white;
+}
+
+.sign_up_ad_title {
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 130%; 
+    padding-bottom: 20px;
+    width: 476px;
+}
+
+.sign_up_ad_text {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 130%; 
+}
+
+.sign_up_inputs {
+    width: 45%;
+}
+
+.inp {
+    display: block;
+    color: rgba(40, 41, 68, 0.70);
+    font-size: 18px;
+    font-weight: 400;
+    line-height: normal;
+    padding: 20px;
+    margin-bottom: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background: #F6F6F6;
+    width: calc(100% - 40px);
+}
+
+.confirm_btn {
+    display: block;
+    border: none;
+    border-radius: 5px;
+    background: #141024;
+    width: 100%;
+    color: white;
+    padding: 20px;
+    color: #FFF;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.confirm_btn:hover {
+    cursor: pointer;
+}
+
+footer {
+    background-color: #141024;
+}
+
+.footer_content {
+    width: 90%;
+    padding: 40px 5%;
+    color: white;
+}
+
+.footer_main {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer_main h1 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 160%;
+}
+
+.footer_subtitle {
+    color: rgba(255, 255, 255, 0.70);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 160%; 
+}
+
+

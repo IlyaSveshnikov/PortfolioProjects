@@ -1,0 +1,161 @@
+@media (max-width: 1085px) {
+    header {
+        min-height: 810px;
+    }
+    .woman {
+        margin-top: 0;
+        height: 500px;
+    }
+    .sign_up_btn {
+        font-size: 16px;
+    }
+    .top_header {
+        width: auto;
+        padding: 10px;
+    }
+    .navbar_links_list {
+        display: none;
+    }
+    .icons {
+        display: flex;
+    }
+    .navbar_logo {
+        font-size: 18px;
+    }
+    .phone_number {
+        display: none;
+    }
+    .main_header {
+        min-height: 740px;
+        height: calc(100vh - 70px);
+    }
+    .course_block {
+        width: 100%;
+        text-align: center;
+        margin-right: 0;
+    }
+    .course_block button {
+        position: absolute;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        left: calc((100vw - 260px) / 2);
+        margin-top: 435px;
+        z-index: 10;
+        text-align: center;
+    }
+    .school_name {
+        font-size: 30px;
+        margin-bottom: 10px;
+    }
+    .school_description {
+        font-size: 16px;
+    }
+    .section_title {
+        font-size: 30px;
+    }
+    .main_header {
+        flex-direction: column;
+        justify-content: center;
+    }
+    .about_text {
+        font-size: 20px;
+    }
+    .digit {
+        font-size: 60px;
+    }
+    .about {
+        margin: 40px auto;
+    }
+    .about_digits {
+        flex-direction: column;
+        gap: 40px 0;
+        text-align: center;
+    }
+    .about_text {
+        width: auto;
+        margin-bottom: 20px;
+    }
+    .rewards_content {
+        padding: 40px 0;
+    }
+    .rewards {
+        display: block;
+        text-align: center;
+    }
+    .reward_card {
+        margin-top: 30px;
+    }
+    .section_title {
+        text-align: center;
+    }
+    .stuff {
+        margin: 60px auto;
+    }
+    .trainer_photo {
+        width: 240px;
+        height: 326px;
+    }
+    .trainers_cards {
+        overflow-x: scroll;
+    }
+    .nav_elems {
+        display: none;
+    }
+    .products {
+        margin: 60px auto;
+    }
+    .products_cards {
+        flex-direction: column;
+        gap: 30px 0;
+    }
+    .product {
+        width: calc(100% - 80px);
+        margin: 0 auto;
+    }
+    .sign_up {
+        background-color: #D52027;
+        background-image: none;
+    }
+    .sign_up_ad_title {
+        width: auto;
+    }
+    .sign_up_content {
+        flex-direction: column;
+        gap: 40px 0;
+        padding: 60px 0;
+    }
+    .sign_up_inputs {
+        width: 100%;
+    }
+    .footer_content {
+        text-align: center;
+    }
+    .footer_main {
+        flex-direction: column;
+        gap: 20px 0;
+    }
+    .footer_main h1 {
+        font-size: 18px;
+    }
+    .footer_subtitle {
+        font-size: 14px;
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 500px) {
+    header {
+        min-height: 690px;
+    }
+    .main_header {
+        min-height: 620px;
+    }
+    .course_block button {
+        margin-top: 335px;
+    }
+    .woman {
+        height: 400px;
+    }
+}
+
+

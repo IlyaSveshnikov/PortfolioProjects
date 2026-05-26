@@ -1,0 +1,19 @@
+@media screen and (max-width: 520px) {
+  .container {
+    width: 220px;
+  }
+  .logo {
+    height: 100px;
+    width: 100px;
+    margin-left: 60px;
+  }
+  .game-name {
+    font-size: 30px;
+  }
+  .choose {
+    font-size: 22px;
+  }
+  .mode-btn {
+    font-size: 18px;
+  }
+}

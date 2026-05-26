@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Резюме — Илья Свешников</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      color: #1a1a1a;
+      background: #f0f0f0;
+      line-height: 1.6;
+    }
+
+    .page {
+      width: 210mm;
+      min-height: 297mm;
+      margin: 20px auto;
+      padding: 14mm 16mm 16mm;
+      background: #fff;
+      box-shadow: 0 4px 32px rgba(0,0,0,0.12);
+    }
+
+    /* ── Шапка ── */
+    .cv-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding-bottom: 16px;
+      border-bottom: 2px solid #3b82f6;
+      margin-bottom: 22px;
+    }
+
+    .cv-name {
+      font-size: 26px;
+      font-weight: 700;
+      color: #0f172a;
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+    }
+
+    .cv-role {
+      font-size: 14px;
+      font-weight: 500;
+      color: #3b82f6;
+      margin-top: 5px;
+    }
+
+    .cv-contacts {
+      text-align: right;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .cv-contacts a,
+    .cv-contacts span {
+      font-size: 12.5px;
+      color: #444;
+      text-decoration: none;
+    }
+
+    .cv-contacts a:hover {
+      color: #3b82f6;
+    }
+
+    .cv-city {
+      color: #888;
+      font-size: 12px;
+      margin-top: 2px;
+    }
+
+    /* ── Секции ── */
+    .cv-section {
+      margin-bottom: 20px;
+    }
+
+    .cv-section-title {
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #3b82f6;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .cv-section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #e2e8f0;
+    }
+
+    /* ── О себе ── */
+    .cv-about p {
+      font-size: 13px;
+      color: #374151;
+      line-height: 1.65;
+    }
+
+    /* ── Навыки ── */
+    .cv-skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .cv-skill {
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1px solid #bfdbfe;
+      border-radius: 5px;
+      padding: 3px 11px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* ── Опыт / Образование ── */
+    .cv-item {
+      margin-bottom: 16px;
+      break-inside: avoid;
+    }
+
+    .cv-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .cv-item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .cv-item-title {
+      font-size: 14px;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .cv-item-date {
+      font-size: 11.5px;
+      color: #94a3b8;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .cv-item-sub {
+      font-size: 12.5px;
+      color: #3b82f6;
+      font-weight: 500;
+      margin: 2px 0 6px;
+    }
+
+    .cv-item ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .cv-item ul li {
+      font-size: 12.5px;
+      color: #374151;
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.55;
+    }
+
+    .cv-item ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: #93c5fd;
+      font-weight: 600;
+    }
+
+    .cv-item p {
+      font-size: 12.5px;
+      color: #374151;
+      line-height: 1.55;
+      margin-top: 4px;
+    }
+
+    /* ── Проекты ── */
+    .cv-projects-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .cv-project {
+      padding: 12px 14px;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      break-inside: avoid;
+    }
+
+    .cv-project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .cv-project-name {
+      font-size: 13px;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .cv-project-stack {
+      font-size: 11px;
+      color: #94a3b8;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .cv-project p {
+      font-size: 12px;
+      color: #6b7280;
+      line-height: 1.5;
+    }
+
+    /* ── Нижняя строка ── */
+    .cv-footer {
+      margin-top: 24px;
+      padding-top: 14px;
+      border-top: 1px solid #e2e8f0;
+      font-size: 11px;
+      color: #94a3b8;
+      text-align: center;
+    }
+
+    /* ── Печать ── */
+    @media print {
+      body {
+        background: white;
+        font-size: 12px;
+      }
+
+      .page {
+        width: 100%;
+        margin: 0;
+        padding: 12mm 14mm;
+        box-shadow: none;
+      }
+
+      .cv-project {
+        border-color: #d1d5db;
+      }
+
+      @page {
+        size: A4;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Шапка -->
+  <header class="cv-header">
+    <div>
+      <div class="cv-name">Илья Свешников</div>
+      <div class="cv-role">Фронтенд-разработчик</div>
+    </div>
+    <div class="cv-contacts">
+      <a href="mailto:ilya_svesh@icloud.com">ilya_svesh@icloud.com</a>
+      <a href="tel:79093285797">+7 (909) 328-57-97</a>
+      <a href="https://t.me/pita_chok">Telegram: @pita_chok</a>
+      <a href="https://github.com/IlyaSveshnikov">github.com/IlyaSveshnikov</a>
+      <span class="cv-city">г. Саранск · готов к удалённой работе</span>
+    </div>
+  </header>
+
+  <!-- О себе -->
+  <section class="cv-section cv-about">
+    <div class="cv-section-title">О себе</div>
+    <p>Фронтенд-разработчик с опытом работы 1 год. Создаю современные адаптивные сайты и веб-приложения — от одностраничных лендингов до React-приложений с авторизацией и работой с API. Работаю с проектами под ключ: проектирование, вёрстка, программирование, выгрузка на сервер, подключение домена. Соблюдаю сроки, пишу чистый код.</p>
+  </section>
+
+  <!-- Навыки -->
+  <section class="cv-section">
+    <div class="cv-section-title">Навыки</div>
+    <div class="cv-skills">
+      <span class="cv-skill">HTML5</span>
+      <span class="cv-skill">CSS3</span>
+      <span class="cv-skill">JavaScript ES6+</span>
+      <span class="cv-skill">React</span>
+      <span class="cv-skill">TypeScript</span>
+      <span class="cv-skill">Next.js</span>
+      <span class="cv-skill">Git / GitHub</span>
+      <span class="cv-skill">Figma</span>
+      <span class="cv-skill">Адаптивная вёрстка</span>
+      <span class="cv-skill">Хостинг / деплой</span>
+    </div>
+  </section>
+
+  <!-- Опыт -->
+  <section class="cv-section">
+    <div class="cv-section-title">Опыт</div>
+    <div class="cv-item">
+      <div class="cv-item-header">
+        <span class="cv-item-title">Фриланс-разработчик</span>
+        <span class="cv-item-date">2025 — настоящее время</span>
+      </div>
+      <div class="cv-item-sub">Самозанятый · Удалённо</div>
+      <ul>
+        <li>Разработка сайтов под ключ: лендинги, корпоративные сайты, веб-приложения на React</li>
+        <li>Создание адаптивных интерфейсов с анимациями, соответствующих макетам из Figma</li>
+        <li>Деплой на хостинг, подключение доменов, поддержка и доработка проектов</li>
+        <li>Прямая работа с заказчиками: сбор требований, согласование, сдача результата в срок</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Проекты -->
+  <section class="cv-section">
+    <div class="cv-section-title">Проекты</div>
+    <div class="cv-projects-grid">
+
+      <div class="cv-project">
+        <div class="cv-project-header">
+          <span class="cv-project-name">Tasker</span>
+          <span class="cv-project-stack">React · TypeScript</span>
+        </div>
+        <p>Веб-приложение для управления задачами.</p>
+      </div>
+
+      <div class="cv-project">
+        <div class="cv-project-header">
+          <span class="cv-project-name">Tank.io</span>
+          <span class="cv-project-stack">JavaScript · Canvas</span>
+        </div>
+        <p>Браузерная игра: управление персонажем, ИИ-противники, игровой цикл на Canvas API, система очков.</p>
+      </div>
+
+      <div class="cv-project">
+        <div class="cv-project-header">
+          <span class="cv-project-name">Uber Eats (клон)</span>
+          <span class="cv-project-stack">JavaScript · HTML/CSS</span>
+        </div>
+        <p>Двухстраничный проект: каталог ресторанов с фильтрацией и динамическое меню с корзиной заказов.</p>
+      </div>
+
+      <div class="cv-project">
+        <div class="cv-project-header">
+          <span class="cv-project-name">Крестики-нолики</span>
+          <span class="cv-project-stack">JavaScript · HTML/CSS</span>
+        </div>
+        <p>Классическая игра с режимами «вдвоём» и «против бота». Алгоритм ИИ на основе минимакса.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Образование -->
+  <section class="cv-section">
+    <div class="cv-section-title">Образование</div>
+    <div class="cv-item">
+      <div class="cv-item-header">
+        <span class="cv-item-title">Бакалавриат · Математика и информационные технологии</span>
+        <span class="cv-item-date">2022 — 2026</span>
+      </div>
+      <div class="cv-item-sub">МГУ им. Н. П. Огарёва · г. Саранск · 3 курс</div>
+    </div>
+  </section>
+
+  <div class="cv-footer">
+    Согласен на обработку персональных данных
+  </div>
+
+</div>
+</body>
+</html>

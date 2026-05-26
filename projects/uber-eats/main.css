@@ -1,0 +1,614 @@
+* {
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    margin: 0px;
+}    
+
+.fplace {
+    height: 76px;
+}
+
+.navpanel {
+    box-shadow: 0 0 16px rgba(38, 38, 38, 0.16);
+    position: fixed;
+    background-color: #fff;
+    top: 0px;
+    right: 0px;
+    left: 0px;
+    z-index: 9999;
+    width: 100%;
+}
+
+.navpanel .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.rpanel {
+    display: flex;
+    align-items: center;
+}
+
+.enter {
+    background-color: white;
+    font-size: 13px;
+    font-weight: 500;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 2px;
+    border: solid #E0E0E0;
+}
+
+.btn {
+    margin-right: 16px;
+}
+
+@media screen and (max-width: 767px) {
+    .rpanel img, .rpanel > a {
+        display: none;
+    }
+
+    .btn {
+        margin-right: 0px;
+        margin-top: 16px;
+        margin-bottom: 16px;
+    }
+}
+
+.enter:hover {
+    cursor: pointer;
+}
+
+.search {
+    margin-top: 56px;
+}
+
+.search input {
+    width: 100%;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    font-size: 16px;
+    line-height: 24px;
+    color: #626262;
+    opacity: 50%;
+}
+
+.search input:focus {
+    outline: none;
+}
+
+.search p  {
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.search hr {
+    border: none;
+    color: #626262;
+    background-color: #626262;
+    height: 1px;
+    margin: 0;
+    opacity: 30%;
+}
+
+.products h2{
+    margin-top: 56px;
+    margin-bottom: 16px;
+    font-weight: 400;
+}
+
+.products {
+    margin-bottom: 64px;
+}
+
+.product {
+    padding-bottom: 16px;
+}
+
+.product img{
+    width: 100%;
+}
+
+.product h6 {
+    padding-top: 16px;
+    margin-top: 0px;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 0px;
+    font-weight: 400;
+}
+
+.kitchen {
+    margin-top: 4px;
+    font-size: 14px;
+    line-height: 21px;
+    color: #626262;
+}
+
+.time {
+    margin-top: 4px;
+    padding-bottom: 20px;
+    font-size: 13px;
+    line-height: 21px;
+}
+
+.highliter:hover {
+    background-color: rgb(117, 117, 117, 0.04);
+}
+
+.pushkin:visited {
+    color: black;
+    text-decoration: none;
+}
+
+.pushkin:active {
+    color: black;
+    text-decoration: none;
+}
+
+.pushkin:link {
+    color: black;
+    text-decoration: none;
+}
+
+.pushkin:hover {
+    color: black;
+    text-decoration: none;
+}
+
+.footer {
+    background-color: #262626;
+}
+
+.white_logo {
+    margin-top: 56px;
+    margin-bottom: 40px;
+}
+
+.sep {
+    background-color: white;
+    color: solid #FFFFFF;
+    border: none;
+    height: 1px;
+    opacity: 40%;
+    margin: 0px;
+}
+
+.lan {
+    background-color: #3B3B3B;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 38px;
+    border-radius: 2px;
+    border: solid #3B3B3B;
+    width: 227px;
+}
+
+.lan:hover {
+    cursor: pointer;
+    border: solid white;
+}
+
+.e_a_l {
+    display: flex;
+    align-items: center;
+}
+
+.earth {
+    margin-left: 16px;
+    margin-right: 16px;
+    height: 15.72px;
+}
+
+.lang {
+    font-size: 13px;
+    color: white;
+    height: 16px;
+}
+
+.arrow {
+    margin-right: 8px;
+}
+
+.hashtag {
+    color: white;
+    font-size: 16px;
+    line-height: 18.75px;
+    margin-top: 33px;
+}
+
+.hash {
+    color: #49A144;
+}
+
+.social {
+    margin-top: 17px;
+    margin-bottom: 39px;
+}
+
+.lists {
+    margin-top: 32px;
+    margin-bottom: 18px;
+} 
+
+.lists p {
+    margin-top: 0px;
+    margin-bottom: 23px;
+}
+
+.lists a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    line-height: 15px;
+}
+
+.lists a:hover {
+    color: #57AD56;
+    text-decoration: none;
+    margin-bottom: 23px;
+}
+
+.lists a:active {
+    color: white;
+    text-decoration: none;
+    margin-bottom: 23px;
+    font-size: 13px;
+    line-height: 15px;
+}
+
+
+.downloads {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.downloads img {
+    margin-right: 12.5px;
+    margin-left: 12.5px;
+    margin-bottom: 25px;
+}
+
+.bline {
+    padding-top: 40px;
+    padding-bottom: 16px;
+}
+
+.bline p {
+    margin-bottom: 24px;
+    margin-top: 0px;
+    font-size: 11px;
+    line-height: 13px;
+    color: white;
+}
+
+.upper {
+    bottom: 24px;
+    right: 16px;
+    position: fixed;
+}
+
+
+
+/* only for pushkin and langs for both*/
+.title {
+    background-image: url(images/phototitle_photo.jpg);
+    background-size: cover;
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.t_content {
+    background-color: #fff;
+    padding-top: 38px; 
+    border-radius: 2px;
+    box-shadow: 0 0 16px rgba(117, 117, 117, 0.2);
+}
+
+.name {
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 42px;
+    text-align: center;
+    margin: 0px;
+}
+
+.kitchen_ {
+    color: #626262;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+.time_ {
+    color: white;
+    background-color: #262626;
+    border-radius: 16px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    font-size: 13px;
+    line-height: 15px;
+}
+
+.undertext {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 38px;
+    padding-left: 38px;
+    padding-top: 54px;
+    padding-bottom: 38px;
+}
+
+.dishes {
+    border: 1px solid rgba(117, 117, 117, 0.2);
+}
+
+ul li {
+    display: inline-block;
+    margin: 0px;
+    padding: 0px;
+    margin-right: 40px;
+    margin-bottom: 32px;
+    margin-top: 32px;
+}
+
+ul {
+    padding: 0px;
+    margin: 0px;
+}
+
+ul li a {
+    color: #626262;
+    font-size: 16px;
+    line-height: 18.75px;
+}
+
+ul li a:active {
+    color: #626262;
+    text-decoration: none;
+}
+
+ul li a:visited {
+    color: #626262;
+    text-decoration: none;
+}
+
+ul li a:link {
+    color: #626262;
+    text-decoration: none;
+}
+
+ul li a:hover {
+    color: #327430;
+    text-decoration: none;
+}
+
+.starters, .starters:active, .starters:link, .starters:visited, .starters:hover {
+    color: #327430;
+}
+
+.p_name {
+    color: black;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 34px;
+    margin-top: 56px;
+    margin-bottom: 32px;
+}
+
+.mobile_dishes_list {
+    display: none;
+}
+
+.s_title {
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 83px;
+    text-overflow: ellipsis; 
+    overflow: hidden; 
+    white-space: nowrap;
+}
+
+.s_price {
+    font-size: 15px;
+    line-height: 21px;
+    font-weight: 500;
+    text-overflow: ellipsis; 
+    overflow: hidden; 
+    white-space: nowrap;
+}
+
+
+.s_des {
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-left: 16px;
+    text-overflow: ellipsis; 
+    overflow: hidden; 
+    white-space: nowrap;
+}
+
+.s_block {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid rgba(117, 117, 117, 0.2);
+    border-radius: 2px;
+}
+
+.s_block:hover {
+    cursor: pointer;
+    background-color: rgb(117, 117, 117, 0.04);
+}
+
+.f_s_card {
+    margin-top: 4px;
+    margin-bottom: 58px;
+    color: #626262;
+    font-size: 13px;
+    line-height: 21px;
+    text-overflow: ellipsis; 
+    overflow: hidden; 
+    white-space: nowrap;
+}
+
+.f_s_title {
+    margin: 0px;
+    font-size: 16px;
+    line-height: 24px;
+    text-overflow: ellipsis; 
+    overflow: hidden; 
+    white-space: nowrap;
+}
+
+.s_block_space {
+    padding-bottom: 49px;
+}
+
+.starters_list {
+    padding-bottom: 31px;
+}
+
+@media screen and (max-width: 992px) {
+    .starters_list {
+        padding-bottom: 16px;
+    }
+
+    .s_block_space {
+        padding-bottom: 32px;
+    }
+
+    .title {
+        background-image: url(images/phototitle2.jpg);
+    }
+
+    .lan {
+        width: 176px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .starters_list {
+        padding-bottom: 24px;
+    }
+
+    .s_block_space {
+        padding-bottom: 16px;
+    }
+
+    .s_des {
+        padding-bottom: 15px;
+        padding-top: 0px;
+        padding-left: 0px;
+    }
+
+    .s_block {
+        border: none;
+        border-bottom: 1px solid rgba(117, 117, 117, 0.2);
+    }
+
+    .s_title {
+        margin-bottom: 41px;
+        font-size: 14px;
+    }
+
+    .f_s_card {
+        margin-top: 4px;
+        margin-bottom: 16px;
+    }
+
+    .f_s_title {
+        font-size: 14px;
+    }
+
+    .s_block img {
+        height: 102px;
+    }
+
+    ul {
+        display: none;
+    }
+
+    .fplace {
+        height: 72px;
+    }
+
+    .undertext {
+        display: block;
+        text-align: center;
+        padding: 0px;
+    }
+
+    .kitchen_ {
+        color: #626262;
+        font-size: 14px;
+        line-height: 16px;
+        margin-top: 40px;
+        margin-bottom: 16px;
+    }
+    
+    .time_ {
+        color: white;
+        width: 70px;
+        margin: auto;
+        text-align: center;
+        background-color: #262626;
+        border-radius: 16px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+        padding-left: 16px;
+        padding-right: 16px;
+        font-size: 12px;
+        line-height: 14px;
+    }
+
+    .t_content {
+        padding-bottom: 24px;
+        position: relative;
+        top: 131px;
+    }
+
+    .title {
+        background-image: url(images/phototitle3.jpg);
+        padding-top: 0px;
+    }
+
+    .name {
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 28px;
+        text-align: center;
+        margin: 0px;
+    }
+
+    .p_name {
+        color: black;
+        font-weight: 400;
+        font-size: 22px;
+        line-height: 34px;
+        margin-top: 111.11px;
+        margin-bottom: 12px;
+        text-align: center;
+    }
+
+    .mobile_dishes_list {
+        display: block;
+        width: 50px;
+        margin-top: 0px;
+        margin-bottom: 43px;
+        border: 0.5px solid rgba(117, 117, 117, 1);
+    }
+
+    .lan {
+        width: 173px;
+    }
+
+}
